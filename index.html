@@ -11,14 +11,29 @@
   <meta property="og:image" content="https://oficina-de-robotica-em-familia.vercel.app/assets/oficina-familia-capa.jpg">
   <link rel="canonical" href="https://oficina-de-robotica-em-familia.vercel.app/">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .oficina-logo img { height: 46px; width: auto; display: block; }
+    .price-anchor { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 14px !important; }
+    .price-old { font-size: 1.15rem; font-weight: 800; color: #D92D20; text-decoration: line-through; text-decoration-thickness: 3px; }
+    .price-off { background: #FFC21C; color: #0B2A5B; font-weight: 900; font-size: .85rem; padding: 4px 10px; border-radius: 999px; }
+    .price-new { font-size: 1.7rem; font-weight: 900; color: #0B2A5B; letter-spacing: -.02em; }
+    .price-note { margin-top: 4px !important; font-size: .82rem; }
+    .guide-anchor { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 14px; }
+    .guide-anchor .price-old { font-size: 1.3rem; }
+    .footer-logo { height: 54px; width: auto; display: block; margin-bottom: 8px; }
+    @media (max-width: 640px) {
+      .oficina-logo img { height: 36px; }
+      .price-new { font-size: 1.45rem; }
+      .price-old { font-size: 1rem; }
+    }
+  </style>
   <script src="page.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <div class="oficina-wrap topbar-row">
-      <a class="oficina-logo" href="#oficina-inicio">
-        <span class="oficina-emblem" aria-hidden="true"><i></i></span>
-        <span>Oficina em Família</span>
+      <a class="oficina-logo" href="#oficina-inicio" aria-label="Oficina de Robótica em Família">
+        <img src="assets/logo-oficina.svg" alt="Oficina de Robótica em Família" width="640" height="160">
       </a>
       <nav aria-label="Navegação da página">
         <a href="#catalogo-da-oficina">Projetos</a>
@@ -34,18 +49,19 @@
         <div class="opening-content">
           <p class="category-line"><span aria-hidden="true"></span> Para pais que querem menos tela em casa</p>
           <h1 id="chamada-da-oficina">Troque a tela por uma invenção <em>que se mexe.</em></h1>
-          <p class="opening-description">Mais de 200 projetos de robótica de papelão para montar com seu filho, com passo a passo ilustrado para imprimir. Do carrinho da rampa ao avião com motor, sem kit caro e com material de casa.</p>
+          <p class="opening-description">Mais de 200 projetos de robótica de papelão para montar com seu filho, com passo a passo em <strong>PDF para imprimir e videoaulas</strong> para assistir juntos. Do carrinho da rampa ao avião com motor, sem kit caro e com material de casa.</p>
 
           <div class="opening-action">
             <a class="action-link action-link-blue" href="#guia-da-oficina">
               Quero montar a primeira invenção <span aria-hidden="true">→</span>
             </a>
-            <p><s>De R$ 49,90</s> por apenas <strong>R$ 14,90</strong> no preço de lançamento · Pagamento único · Material digital</p>
+            <p class="price-anchor"><span class="price-old">De R$ 49,90</span><span class="price-off">-70%</span><span class="price-new">por R$ 14,90</span></p>
+            <p class="price-note">Preço de lançamento · Pagamento único · PDF + videoaulas</p>
           </div>
 
           <dl class="opening-facts">
             <div><dt>200+</dt><dd>projetos para montar e testar</dd></div>
-            <div><dt>PDF</dt><dd>passo a passo para imprimir</dd></div>
+            <div><dt>PDF + Vídeo</dt><dd>fichas e videoaulas passo a passo</dd></div>
             <div><dt>2 bônus</dt><dd>para preparar e testar</dd></div>
           </dl>
         </div>
@@ -138,7 +154,7 @@
       <div>
         <div class="band-heading">
           <h2 id="titulo-do-guia">O que vem com o guia</h2>
-          <p>O guia digital reúne mais de 200 projetos imprimíveis. Vocês podem escolher uma montagem de papelão para começar e voltar ao catálogo quando quiserem experimentar um mecanismo diferente.</p>
+          <p>O guia digital reúne mais de 200 projetos com fichas em PDF para imprimir e videoaulas passo a passo. Vocês podem escolher uma montagem de papelão para começar e voltar ao catálogo quando quiserem experimentar um mecanismo diferente.</p>
         </div>
         <h3 class="extras-heading">2 bônus incluídos</h3>
         <div class="extras-list">
@@ -159,16 +175,17 @@
           <img src="assets/oficina-familia-capa.jpg" alt="" width="900" height="900" loading="lazy">
           <h3 class="guide-name">Oficina de Robótica em Família</h3>
         </div>
-        <p class="guide-payment"><s>De R$ 49,90</s> no preço de lançamento</p>
+        <p class="guide-anchor"><span class="price-old">De R$ 49,90</span><span class="price-off">-70%</span></p>
         <p class="guide-price">R$ 14<span>,90</span></p>
-        <p class="guide-payment">Pagamento único</p>
+        <p class="guide-payment">Preço de lançamento · Pagamento único</p>
         <ul>
           <li>Mais de 200 projetos com passo a passo em PDF</li>
+          <li>Videoaulas para montar junto, etapa por etapa</li>
           <li>2 guias de apoio para preparar e testar</li>
           <li>Arquivos digitais para imprimir e usar na mesa</li>
         </ul>
         <button class="action-link action-link-blue" type="button" disabled>Compra em breve</button>
-        <p class="guide-availability">Material digital em PDF · Pagamento único</p>
+        <p class="guide-availability">Material digital em PDF + videoaulas · Pagamento único</p>
       </div>
     </section>
 
@@ -208,6 +225,7 @@
     <div class="oficina-wrap">
       <div class="footer-layout">
         <div class="footer-contact">
+          <img class="footer-logo" src="assets/logo-oficina.svg" alt="Oficina de Robótica em Família" width="640" height="160" loading="lazy">
           <span>Oficina de Robótica em Família</span>
           <a href="mailto:yagoscavela@gmail.com">yagoscavela@gmail.com</a>
         </div>
